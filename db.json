@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@books.com",
+      "password": "admin123"
+    },
+    {
+      "username": "luchezar_a",
+      "email": "lachezaratanasov1705@gmail.com",
+      "password": "123456",
+      "id": 2
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Pragmatic Programmer",
+      "author": "David Thomas & Andrew Hunt",
+      "genre": "Technology",
+      "price": 39.99,
+      "year": 2019,
+      "description": "Your journey to mastery. A classic guide to software craftsmanship.",
+      "cover": "https://images-na.ssl-images-amazon.com/images/I/71f743sOPoL.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "genre": "Technology",
+      "price": 34.99,
+      "year": 2008,
+      "description": "A handbook of agile software craftsmanship. Essential reading for every developer.",
+      "cover": "https://images-na.ssl-images-amazon.com/images/I/41xShlnTZTL.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "genre": "Science Fiction",
+      "price": 18.99,
+      "year": 1965,
+      "description": "Set in the distant future, Dune tells the story of young Paul Atreides on the desert planet Arrakis.Set in the distant future.",
+      "cover": "https://images-na.ssl-images-amazon.com/images/I/81ym3QUd3KL.jpg"
+    },
+    {
+      "id": 4,
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopia",
+      "price": 12.99,
+      "year": 1949,
+      "description": "A chilling portrait of a totalitarian society and the power of surveillance.",
+      "cover": "https://images-na.ssl-images-amazon.com/images/I/81ym3QUd3KL.jpg"
+    },
+    {
+      "id": 5,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Classic",
+      "price": 10.99,
+      "year": 1925,
+      "description": "A masterpiece of the American Dream, desire, and disillusionment.",
+      "cover": "https://images-na.ssl-images-amazon.com/images/I/71FTb9X6wsL.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "genre": "History",
+      "price": 22.99,
+      "year": 2011,
+      "description": "A brief history of humankind from the Stone Age to the present.",
+      "cover": "https://images-na.ssl-images-amazon.com/images/I/71FTb9X6wsL.jpg"
+    },
+    {
+      "title": "Lachezar",
+      "author": "Atanasov",
+      "genre": "Technology",
+      "price": 2222,
+      "year": 2222,
+      "description": "TESTTESTTESTTESTTESTTESTTESTTESTTESTTESTTEST",
+      "cover": "https://images-na.ssl-images-amazon.com/images/I/71FTb9X6wsL.jpg",
+      "id": 7
+    }
+  ]
+}
